@@ -1,0 +1,26 @@
+# Raw data — large and externally sourced (see data/raw/README.md)
+data/raw/*.csv
+data/raw/*.zip
+
+# Local databases
+*.duckdb
+*.duckdb.wal
+*.db
+
+# Environment / secrets
+.env
+*.env
+
+# Power BI temp / lock files
+~$*
+*.pbix.tmp
+
+# Python (if helper scripts are added)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
