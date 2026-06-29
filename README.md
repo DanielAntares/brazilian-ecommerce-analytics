@@ -187,5 +187,4 @@ RUNBOOK.md           # day-to-day: start the DB, refresh, troubleshoot
 ## Tech
 
 PostgreSQL (or DuckDB), advanced SQL, Power BI + DAX, dimensional modeling,
-Docker. Built as a data-analyst portfolio companion to a separate Python/ML
-project, [Data Job Market Intelligence](https://github.com/DanielAntares/data-job-market-intelligence).
+Docker.
